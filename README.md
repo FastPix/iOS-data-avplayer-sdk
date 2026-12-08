@@ -10,7 +10,7 @@ The FastPix Video Data SDK for AVPlayer adds real-time video analytics and Quali
 
 **Works with:** iOS 13+ · tvOS · Swift 5.9 · Swift Package Manager · AVPlayer / AVPlayerLayer / AVPlayerViewController
 
-📖 **Monitor AVPlayer docs:** https://fastpix.com/docs/ios-and-cross-platform-players/monitor-avplayer &nbsp;·&nbsp; 🚀 **Dashboard:** https://dashboard.fastpix.com
+**Monitor AVPlayer docs:** https://fastpix.com/docs/ios-and-cross-platform-players/monitor-avplayer &nbsp;·&nbsp;**Dashboard:** https://dashboard.fastpix.com
 
 <br />
 
